@@ -84,6 +84,8 @@ return array(
     'SeriouslySimplePodcasting\\Repositories\\Series_Repository' => $baseDir . '/php/classes/repositories/class-series-repository.php',
     'SeriouslySimplePodcasting\\Repositories\\Settings_Config' => $baseDir . '/php/classes/repositories/class-settings-config.php',
     'SeriouslySimplePodcasting\\Repositories\\Sync_Refusal_Repository' => $baseDir . '/php/classes/repositories/class-sync-refusal-repository.php',
+    'SeriouslySimplePodcasting\\Rest\\Castos_Request_Authenticator' => $baseDir . '/php/classes/rest/class-castos-request-authenticator.php',
+    'SeriouslySimplePodcasting\\Rest\\Episode_Visibility_Query' => $baseDir . '/php/classes/rest/class-episode-visibility-query.php',
     'SeriouslySimplePodcasting\\Rest\\Episodes_Rest_Controller' => $baseDir . '/php/classes/rest/class-episodes-rest-controller.php',
     'SeriouslySimplePodcasting\\Rest\\Rest_Api_Controller' => $baseDir . '/php/classes/rest/class-rest-api-controller.php',
     'SeriouslySimplePodcasting\\ShortCodes\\Episode_List' => $baseDir . '/php/classes/shortcodes/class-episode-list.php',

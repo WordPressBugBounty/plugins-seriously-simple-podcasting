@@ -85,6 +85,8 @@ class ComposerStaticInit2bd70da3d64bc8295f0267f801395aa1
         'SeriouslySimplePodcasting\\Repositories\\Series_Repository' => __DIR__ . '/../..' . '/php/classes/repositories/class-series-repository.php',
         'SeriouslySimplePodcasting\\Repositories\\Settings_Config' => __DIR__ . '/../..' . '/php/classes/repositories/class-settings-config.php',
         'SeriouslySimplePodcasting\\Repositories\\Sync_Refusal_Repository' => __DIR__ . '/../..' . '/php/classes/repositories/class-sync-refusal-repository.php',
+        'SeriouslySimplePodcasting\\Rest\\Castos_Request_Authenticator' => __DIR__ . '/../..' . '/php/classes/rest/class-castos-request-authenticator.php',
+        'SeriouslySimplePodcasting\\Rest\\Episode_Visibility_Query' => __DIR__ . '/../..' . '/php/classes/rest/class-episode-visibility-query.php',
         'SeriouslySimplePodcasting\\Rest\\Episodes_Rest_Controller' => __DIR__ . '/../..' . '/php/classes/rest/class-episodes-rest-controller.php',
         'SeriouslySimplePodcasting\\Rest\\Rest_Api_Controller' => __DIR__ . '/../..' . '/php/classes/rest/class-rest-api-controller.php',
         'SeriouslySimplePodcasting\\ShortCodes\\Episode_List' => __DIR__ . '/../..' . '/php/classes/shortcodes/class-episode-list.php',

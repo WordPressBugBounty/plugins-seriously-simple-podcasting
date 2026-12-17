@@ -3,7 +3,7 @@
         'name' => 'castos/seriously-simple-podcasting',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '607ef4ef9c83aec5108a43363d4843c8d012da45',
+        'reference' => '065b174789043aa9181d76bdaca1475b254b050a',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'castos/seriously-simple-podcasting' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '607ef4ef9c83aec5108a43363d4843c8d012da45',
+            'reference' => '065b174789043aa9181d76bdaca1475b254b050a',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
